@@ -24,7 +24,7 @@
         "@types/glob": "5.0.30",
         "@types/htmlparser2": "3.7.29",
         "@types/node": "12.7.3",
-        "glob": "7.1.2",
+        "glob": "14.0.6",
         "htmlparser2": "3.9.2",
         "typescript": "3.1.1",
         "parsimmon": "1.4.0",
